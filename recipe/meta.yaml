@@ -18,14 +18,14 @@ requirements:
   host:
     - python {{ python_min }}
     - pip
-    - setuptools
+    - setuptools >=42
     # it looks like numpy is imported in the setup.py via
     # another import, but the package does not build against
     # the numpy C API - thus I am putting it in host here
     - numpy
   run:
     - python >={{ python_min }}
-    - numpy
+    - numpy >=1.21
     - typing_extensions
 
 test:
